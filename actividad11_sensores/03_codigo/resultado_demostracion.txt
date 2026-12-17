@@ -1,0 +1,13 @@
+=== REPORTE DE SENSORES ===
+Sensor de red 101 | Sensor perimetral | IP: 192.0.2.15 | Estado: Activo | Atención: Pendiente | Gravedad: Media | Técnico: María López
+Sensor físico 102 | Sensor de temperatura | Ubicación: Laboratorio A | Estado: Activo | Atención: Atendido | Gravedad: Alta | Técnico: Sin asignar
+Sensor de red 103 | Detector de tráfico | IP: 192.0.2.16 | Estado: Activo | Atención: Pendiente | Gravedad: Critica | Técnico: Sin asignar
+Sensor físico 104 | Control de acceso | Ubicación: Entrada principal | Estado: Activo | Atención: Pendiente | Gravedad: Alta | Técnico: Sin asignar
+Sensor de red 105 | Monitor de servidor | IP: 192.0.2.17 | Estado: Activo | Atención: Pendiente | Gravedad: Alta | Técnico: Sin asignar
+Sensor físico 106 | Detector ambiental | Ubicación: Laboratorio B | Estado: Activo | Atención: Atendido | Gravedad: Baja | Técnico: Sin asignar
+
+PENDIENTES PRIORIZADOS
+Sensor de red 103 | Detector de tráfico | IP: 192.0.2.16 | Estado: Activo | Atención: Pendiente | Gravedad: Critica | Técnico: Sin asignar
+Sensor físico 104 | Control de acceso | Ubicación: Entrada principal | Estado: Activo | Atención: Pendiente | Gravedad: Alta | Técnico: Sin asignar
+Sensor de red 105 | Monitor de servidor | IP: 192.0.2.17 | Estado: Activo | Atención: Pendiente | Gravedad: Alta | Técnico: Sin asignar
+Sensor de red 101 | Sensor perimetral | IP: 192.0.2.15 | Estado: Activo | Atención: Pendiente | Gravedad: Media | Técnico: María López
