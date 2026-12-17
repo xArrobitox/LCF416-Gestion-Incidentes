@@ -1,0 +1,15 @@
+test_T1_orden_de_prioridad (test_sensores.PruebasSensoresPriorizados.test_T1_orden_de_prioridad) ... ok
+test_T2_exclusion_de_atendidos (test_sensores.PruebasSensoresPriorizados.test_T2_exclusion_de_atendidos) ... ok
+test_T3_catalogo_vacio (test_sensores.PruebasSensoresPriorizados.test_T3_catalogo_vacio) ... ok
+test_T4_empate_estable (test_sensores.PruebasSensoresPriorizados.test_T4_empate_estable) ... ok
+test_T5_no_mutacion_de_coleccion (test_sensores.PruebasSensoresPriorizados.test_T5_no_mutacion_de_coleccion) ... ok
+test_T6_gravedad_invalida_al_crear (test_sensores.PruebasSensoresPriorizados.test_T6_gravedad_invalida_al_crear) ... ok
+test_compatibilidad_con_subclases_y_polimorfismo (test_sensores.PruebasSensoresPriorizados.test_compatibilidad_con_subclases_y_polimorfismo) ... ok
+test_estado_atencion_invalido (test_sensores.PruebasSensoresPriorizados.test_estado_atencion_invalido) ... ok
+test_funciones_previas_del_catalogo (test_sensores.PruebasSensoresPriorizados.test_funciones_previas_del_catalogo) ... ok
+test_no_cambia_referencias_de_objetos (test_sensores.PruebasSensoresPriorizados.test_no_cambia_referencias_de_objetos) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
